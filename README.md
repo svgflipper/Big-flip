@@ -25,16 +25,30 @@ Big Flip provides a unique twist on classic flipper games by:
 
 ## Getting Started
 
+### Prerequisites
+
+- [Add your requirements here]
+
 ### Installation
 
 ```bash
 git clone https://github.com/svgflipper/Big-flip.git
 cd Big-flip
+# Add installation commands here
 ```
 
 ### Usage
 
-[Add specific usage instructions here once you've developed the project]
+```bash
+# Add usage commands here
+```
+
+**Example:**
+```
+1. Launch Big Flip
+2. Select your flip mode (Playfield, Controls, or Both)
+3. Play as normal with your chosen flip active!
+```
 
 ## For Everyone
 
@@ -46,6 +60,19 @@ Big Flip is designed for **anyone** who enjoys:
 
 No matter your skill level, Big Flip offers a fresh way to experience flipper gaming!
 
+## Project Status
+
+🚧 **In Development** - Core features being built
+
+## Roadmap
+
+- [ ] Playfield flip functionality
+- [ ] Button reverse system
+- [ ] Combined flip mode
+- [ ] User interface
+- [ ] Testing & bug fixes
+- [ ] Release v1.0
+
 ## Contributing
 
 Contributions are welcome! Feel free to:
@@ -55,7 +82,11 @@ Contributions are welcome! Feel free to:
 
 ## License
 
-[Add your license here]
+[Add your license here - e.g., MIT, GPL, Apache 2.0]
+
+## Support
+
+Need help? Open an [issue](https://github.com/svgflipper/Big-flip/issues) on GitHub!
 
 ## Author
 
